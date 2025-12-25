@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Your Year with ChatGPT – Kenta</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <div class="nav-logo">Your Year with ChatGPT</div>
+      <div class="nav-links">
+        <a href="#overview">Overview</a>
+        <a href="#usage">Usage</a>
+        <a href="#creations">Creations</a>
+        <a href="#moments">Moments</a>
+        <a href="#chapters">Chapters</a>
+        <a href="#before-after">Before / After</a>
+        <a href="#manifesto">2026</a>
+      </div>
+    </nav>
+    <div class="hero-content section-fade">
+      <p class="hero-tagline">Wrapped · 2025</p>
+      <h1 id="hero-title">Kenta’s Year with ChatGPT</h1>
+      <p id="hero-subtitle" class="hero-subtitle">
+        A year of building, learning, and becoming more myself.
+      </p>
+      <div class="hero-meta">
+        <span id="hero-role">Waseda University · SEALS</span>
+        <span id="hero-locations">Lund · Wakayama · Tokyo</span>
+        <span id="hero-hours">250+ hours together</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Overview -->
+    <section id="overview" class="section section-fade">
+      <h2>Overview</h2>
+      <p class="section-intro">
+        This page is your Spotify Wrapped–style recap of how you and ChatGPT
+        worked together in 2025. Every section below is generated from your
+        actual story: what you built, struggled with, and discovered.
+      </p>
+      <div class="overview-grid">
+        <div class="card">
+          <h3>Theme of the Year</h3>
+          <p id="overview-theme"></p>
+        </div>
+        <div class="card">
+          <h3>Started Using · Month</h3>
+          <p id="overview-start"></p>
+        </div>
+        <div class="card">
+          <h3>Estimated Time Together</h3>
+          <p id="overview-hours"></p>
+        </div>
+        <div class="card">
+          <h3>Places You Used ChatGPT</h3>
+          <p id="overview-locations"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Usage Breakdown -->
+    <section id="usage" class="section section-fade">
+      <h2>How You Used ChatGPT</h2>
+      <p class="section-intro">
+        From exam prep to地方創生の構想まで。  
+        今年の使い方をカテゴリ別に“感覚比率”で可視化しました。
+      </p>
+      <div id="usage-chart" class="usage-chart"></div>
+      <small class="small-note">
+        ※ 数値は「体感の比率」をベースにしたラフなスコアです。
+      </small>
+    </section>
+
+    <!-- Creations -->
+    <section id="creations" class="section section-fade">
+      <h2>Things You Built</h2>
+      <p class="section-intro">
+        ChatGPTは「答え」だけじゃなく、「作品」を一緒に作る相棒でした。
+      </p>
+      <div id="creations-grid" class="card-grid"></div>
+    </section>
+
+    <!-- Moments -->
+    <section id="moments" class="section section-fade">
+      <h2>Top Moments</h2>
+      <p class="section-intro">
+        振り返るとちょっと笑えて、でもちゃんと前に進んでいた瞬間たち。
+      </p>
+      <div id="moments-grid" class="card-grid moments-grid"></div>
+    </section>
+
+    <!-- Chapters -->
+    <section id="chapters" class="section section-fade">
+      <h2>Your 2025 in Chapters</h2>
+      <p class="section-intro">
+        1年を通しての物語。就活・留学・地方創生・AI。  
+        それぞれのフェーズには違うテーマがありました。
+      </p>
+      <div id="chapters-timeline" class="timeline"></div>
+    </section>
+
+    <!-- Before / After -->
+    <section id="before-after" class="section section-fade">
+      <h2>Before & After</h2>
+      <p class="section-intro">
+        この1年で「見え方」がどう変わったか。  
+        英語、キャリア、ツール、自分像という4つのレンズで整理しました。
+      </p>
+      <div id="before-after-grid" class="before-after-grid"></div>
+    </section>
+
+    <!-- Quotes -->
+    <section id="quotes" class="section section-fade">
+      <h2>Lines to Remember</h2>
+      <p class="section-intro">
+        ことしの自分を象徴するフレーズたち。  
+        すこし大げさなくらいが、ちょうどいい。
+      </p>
+      <div class="quote-box">
+        <p id="quote-text" class="quote-text"></p>
+        <div class="quote-dots" id="quote-dots"></div>
+      </div>
+    </section>
+
+    <!-- Manifesto -->
+    <section id="manifesto" class="section section-fade">
+      <h2>2026 Manifesto</h2>
+      <p class="section-intro">
+        来年の主役は、もう「不安」じゃない。  
+        「自分の物語で戦う」と決めたあなたへ。
+      </p>
+      <div id="manifesto-content" class="manifesto"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>
+      Built for <strong>Kenta</strong> ·
+      <span>“You didn’t just search. You built.”</span>
+    </p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
